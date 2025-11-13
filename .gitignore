@@ -1,0 +1,7 @@
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+
+# Windows system files (if you're on Windows)
+Thumbs.db
